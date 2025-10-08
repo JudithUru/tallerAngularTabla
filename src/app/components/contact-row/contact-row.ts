@@ -2,7 +2,7 @@ import { Component } from '@angular/core';
 
 import {Input} from '@angular/core';
 
-import {Contact} from '../contact-list/contact-list';
+import {Contact} from '../../servicios/recursos';
 
 // @Component({
 //   selector: 'app-contact-row',

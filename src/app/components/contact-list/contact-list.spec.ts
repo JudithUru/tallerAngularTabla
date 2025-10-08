@@ -1,6 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { Contact, ContactList } from './contact-list';
+import {ContactList } from './contact-list';
 
 
 describe('ContactList', () => {
